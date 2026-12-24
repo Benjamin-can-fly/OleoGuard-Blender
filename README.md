@@ -1,12 +1,13 @@
 # OleoGuard M3 · 浮油回收机器人
 
-[**下载 Blender 源文件**](https://raw.githubusercontent.com/Benjamin-can-fly/OleoGuard-Blender/main/OleoGuard_M3.blend)  ·  [查看零件索引](Parts_M3.csv)  ·  [跳到油路剖视](#flow)
+[**下载 Blender 源文件**](https://raw.githubusercontent.com/Benjamin-can-fly/OleoGuard-Blender/main/OleoGuard_M3.blend)  ·  [**查看十页结构图册**](OleoGuard_M3_Atlas.pdf)  ·  [下载 PDF](https://raw.githubusercontent.com/Benjamin-can-fly/OleoGuard-Blender/main/OleoGuard_M3_Atlas.pdf)  ·  [零件索引](Parts_M3.csv)
 
 ![OleoGuard M3 双体船、V 形导流臂、回收带、分离罐与光伏组件](figures/overview.png)
 
 这份模型用于评审浮油收集、压榨、分流和储液机构。打开 `OleoGuard_M3.blend` 后，首个场景显示整机标注。想直接看内部油路，在 Blender 右上角的场景菜单依次选择 **04、05、06**。
 
-<a id="flow"></a>
+**分享与预览**　网页可直接看下方的油路剖视。手机端可打开 [7.6 MB 中文图册](OleoGuard_M3_Atlas.pdf)，第 4 至 6 页连续展示压榨、分流和抽卸过程。第 2 页右下角的链接可返回本仓库。需要旋转、播放或修改三维模型时，下载 39.9 MB 的 Blender 源文件。
+
 ## 油液怎样进入两侧储液舱
 
 **1 · 从海绵到集液盘**
