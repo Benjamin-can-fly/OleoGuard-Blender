@@ -1,0 +1,6 @@
+*.blend binary
+*.pdf binary
+*.png binary
+*.md text eol=lf
+*.csv text eol=lf
+*.txt text eol=lf
